@@ -112,12 +112,8 @@ El **backend no está en este repositorio.**
 
 ## Estado del proyecto
 
-Proyecto académico en desarrollo. Última actividad en el repositorio: junio de 2025.
+Proyecto académico terminado. Última actividad en el repositorio: junio de 2025.
 
 ## Autor
 
 [@AntonioCasNav](https://github.com/AntonioCasNav)
-
-## Licencia
-
-Sin licencia definida. Añade un archivo `LICENSE` si quieres permitir su reutilización.
