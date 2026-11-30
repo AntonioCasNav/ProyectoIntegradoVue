@@ -4,7 +4,7 @@ Aplicación móvil y web para jugadores. Permite consultar estadísticas de part
 
 Este repositorio es el **cliente (frontend)** de GameConnect. Procede de mi **Trabajo de Fin de Grado (TFG)**.
 
-> Completa aquí: título del TFG, titulación, centro y curso. Ejemplo: *"TFG del Grado en Desarrollo de Aplicaciones Multiplataforma, IES …, curso 2024/2025"*.
+TFG del Grado en Desarrollo de Aplicaciones Multiplataforma, IES JULIO VERNE, curso 2024/2025*.
 
 ## Qué hace la aplicación
 
